@@ -1,0 +1,6 @@
+Patient_ID,Patient_Name,Department,Doctor_Assigned,Days_Admitted,Bill_Amount
+201,Ali Raza,Cardiology,Dr. H. Siddiqui,4,45000
+202,Sara Khan,Neurology,Dr. N. Javed,7,82000
+203,Usman Tariq,Orthopedics,Dr. K. Mahmood,3,35000
+204,Ayesha Malik,Pediatrics,Dr. Z. Farooq,2,18000
+205,Bilal Ahmed,Dermatology,Dr. M. Akram,1,12000
